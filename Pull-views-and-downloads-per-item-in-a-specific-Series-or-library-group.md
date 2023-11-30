@@ -9,5 +9,6 @@ For example, find views and downloads for all Scientific Reports published in 20
 * Check the query in column B: https://stats.figshare.com/total/**downloads**/article/ or https://stats.figshare.com/total/**views**/article/
 * Column C should automatically populate - it may take a while to think if there are many article-IDs but it'll get there in the end.
 
-![image](https://github.com/ffionbell/ices-library/assets/79839504/7d3c2fae-19d8-4e0a-9e20-e0a06666a786)
+![image](https://github.com/ices-publications/ices-library/assets/79839504/e209a6d6-43cd-4d6a-bd99-3882baa72e37)
+
 

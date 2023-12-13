@@ -13,4 +13,5 @@ Welcome to the ices-library wiki!
 
 [See top referrals for an item](https://github.com/ices-publications/ices-library/wiki/Pull-top-referrals-for-an-item)
 
-
+## Advice
+[Create drafts and DOIs for recurrent advice](https://github.com/ices-publications/ices-library/wiki/Creating-library-items-with-metadata-and-reserving-DOis-for-recurrent-advice)
